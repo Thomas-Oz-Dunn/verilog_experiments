@@ -1,0 +1,18 @@
+# Build a circuit for
+
+# Detecting solar cell degredation
+
+# Perform annealing operation
+
+# Measure effectiveness and monitor for future
+
+# TMRG and RH the FPGA
+
+
+https://github.com/gtkwave/gtkwave
+
+https://github.com/steveicarus/iverilog
+
+https://www.cocotb.org/
+
+https://github.com/rlf-arlut/tmrg
